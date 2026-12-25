@@ -18,14 +18,16 @@ This repository is a small proof of concept of that approach. **All data here is
 | --- | --- | --- |
 | Data | Power BI report | `sample_sales.csv` |
 | Connection | Local MCP server for Power BI | `mcp_server.py` |
-| HTML email | Generated with Claude | `kpi_report.py` |
+| HTML email | Generated with Claude | `kpi_report.py` and `email_template.py` |
 | Delivery | Power Automate, every hour | Steps in [power-automate-flow.md](power-automate-flow.md) |
 
 ## What the email looks like
 
 ![Email preview](email-preview.png)
 
-It shows sales, orders, average order value and progress against the daily target. It also has the hourly trend, a comparison with yesterday and a split by store. The full HTML is in [sample_email.html](sample_email.html).
+It shows today's sales against the target, then 11 KPIs for today, this week and this month. Each one is compared with last week and last month at the same point. The KPIs include customers, basket size, average order, gross margin, discounts and returns. Below that are the weekly trend and sales by category. The full HTML is in [sample_email.html](sample_email.html).
+
+The sample file holds about 24,500 made-up orders, from 1 November 2025 to 15 January 2026.
 
 ## Run it
 
@@ -54,7 +56,7 @@ This writes the email to `sample_email.html`. Open it in a browser. Try another 
 }
 ```
 
-4. Restart Claude Desktop and ask: "How are sales at 3 pm compared with yesterday?" or "Create the KPI email for 6 pm."
+4. Restart Claude Desktop and ask: "How are sales at 3 pm compared with last week?" or "Create the KPI email for 6 pm."
 
 ## Use it with a real Power BI report
 
@@ -64,9 +66,10 @@ Replace the demo server with an MCP server that can query a Power BI model, such
 
 | File | What it does |
 | --- | --- |
-| `kpi_report.py` | Calculates the KPIs and builds the HTML email |
+| `kpi_report.py` | Calculates the KPIs and saves the email |
+| `email_template.py` | The look of the HTML email |
 | `mcp_server.py` | Gives Claude two tools: read the KPIs, create the email |
-| `make_sample_data.py` | Creates the made-up sales data |
+| `make_sample_data.py` | Creates the made-up orders |
 | `power-automate-flow.md` | Steps to send the email every hour |
 
 ## Author

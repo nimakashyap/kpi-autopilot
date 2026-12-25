@@ -12,7 +12,7 @@ server = MCPServer("kpi-autopilot")
 
 @server.tool()
 def get_hourly_kpis(hour: int = 15) -> dict:
-    """Sales KPIs up to the given hour (1 to 24), compared with the same hours yesterday."""
+    """Sales KPIs up to the given hour (1 to 24), with this week and this month against last week and last month."""
     return kpi_report.get_kpis(hour)
 
 
