@@ -1,0 +1,369 @@
+date,hour,store,category,orders,sales
+2026-01-14,0,Online,Clothing,3,2190
+2026-01-14,0,Online,Footwear,2,2804
+2026-01-14,0,Online,Home,2,2001
+2026-01-14,0,Online,Beauty,3,1824
+2026-01-14,1,Online,Clothing,2,1617
+2026-01-14,1,Online,Footwear,1,1231
+2026-01-14,1,Online,Home,2,2268
+2026-01-14,1,Online,Beauty,2,1283
+2026-01-14,2,Online,Clothing,2,1468
+2026-01-14,2,Online,Footwear,1,1312
+2026-01-14,2,Online,Home,1,1012
+2026-01-14,2,Online,Beauty,1,560
+2026-01-14,5,Online,Clothing,2,1579
+2026-01-14,5,Online,Footwear,2,3134
+2026-01-14,5,Online,Home,1,1007
+2026-01-14,5,Online,Beauty,2,1203
+2026-01-14,6,Online,Clothing,4,3430
+2026-01-14,6,Online,Footwear,4,6206
+2026-01-14,6,Online,Home,2,2346
+2026-01-14,6,Online,Beauty,3,1820
+2026-01-14,7,Online,Clothing,5,3840
+2026-01-14,7,Online,Footwear,6,9334
+2026-01-14,7,Online,Home,4,4583
+2026-01-14,7,Online,Beauty,5,2688
+2026-01-14,8,Online,Clothing,8,7477
+2026-01-14,8,Online,Footwear,5,6072
+2026-01-14,8,Online,Home,8,9980
+2026-01-14,8,Online,Beauty,4,2390
+2026-01-14,9,Online,Clothing,7,5436
+2026-01-14,9,Online,Footwear,8,11973
+2026-01-14,9,Online,Home,6,6227
+2026-01-14,9,Online,Beauty,10,6270
+2026-01-14,10,Store North,Clothing,3,2563
+2026-01-14,10,Store North,Footwear,3,3853
+2026-01-14,10,Store North,Home,3,3387
+2026-01-14,10,Store North,Beauty,3,1649
+2026-01-14,10,Store South,Clothing,2,1767
+2026-01-14,10,Store South,Footwear,2,3141
+2026-01-14,10,Store South,Home,3,2875
+2026-01-14,10,Store South,Beauty,2,1261
+2026-01-14,10,Online,Clothing,6,4537
+2026-01-14,10,Online,Footwear,10,14298
+2026-01-14,10,Online,Home,7,8357
+2026-01-14,10,Online,Beauty,9,4898
+2026-01-14,11,Store North,Clothing,4,3330
+2026-01-14,11,Store North,Footwear,6,8317
+2026-01-14,11,Store North,Home,7,8100
+2026-01-14,11,Store North,Beauty,8,4222
+2026-01-14,11,Store South,Clothing,4,3236
+2026-01-14,11,Store South,Footwear,6,7767
+2026-01-14,11,Store South,Home,3,3249
+2026-01-14,11,Store South,Beauty,4,2241
+2026-01-14,11,Online,Clothing,7,6706
+2026-01-14,11,Online,Footwear,9,13966
+2026-01-14,11,Online,Home,9,8565
+2026-01-14,11,Online,Beauty,13,8586
+2026-01-14,12,Store North,Clothing,12,11505
+2026-01-14,12,Store North,Footwear,11,13858
+2026-01-14,12,Store North,Home,8,8044
+2026-01-14,12,Store North,Beauty,8,4164
+2026-01-14,12,Store South,Clothing,6,5843
+2026-01-14,12,Store South,Footwear,5,7597
+2026-01-14,12,Store South,Home,6,6448
+2026-01-14,12,Store South,Beauty,9,6203
+2026-01-14,12,Online,Clothing,9,8151
+2026-01-14,12,Online,Footwear,7,9202
+2026-01-14,12,Online,Home,12,13514
+2026-01-14,12,Online,Beauty,9,5802
+2026-01-14,13,Store North,Clothing,6,5229
+2026-01-14,13,Store North,Footwear,10,15481
+2026-01-14,13,Store North,Home,7,8764
+2026-01-14,13,Store North,Beauty,6,3261
+2026-01-14,13,Store South,Clothing,8,7157
+2026-01-14,13,Store South,Footwear,6,7442
+2026-01-14,13,Store South,Home,9,9146
+2026-01-14,13,Store South,Beauty,8,4972
+2026-01-14,13,Online,Clothing,8,6971
+2026-01-14,13,Online,Footwear,9,14243
+2026-01-14,13,Online,Home,7,8199
+2026-01-14,13,Online,Beauty,7,4069
+2026-01-14,14,Store North,Clothing,10,7990
+2026-01-14,14,Store North,Footwear,7,10540
+2026-01-14,14,Store North,Home,6,6517
+2026-01-14,14,Store North,Beauty,12,8272
+2026-01-14,14,Store South,Clothing,4,3107
+2026-01-14,14,Store South,Footwear,5,7910
+2026-01-14,14,Store South,Home,8,9801
+2026-01-14,14,Store South,Beauty,6,3230
+2026-01-14,14,Online,Clothing,10,9019
+2026-01-14,14,Online,Footwear,8,12837
+2026-01-14,14,Online,Home,8,7501
+2026-01-14,14,Online,Beauty,9,5075
+2026-01-14,15,Store North,Clothing,8,7695
+2026-01-14,15,Store North,Footwear,5,6192
+2026-01-14,15,Store North,Home,5,5588
+2026-01-14,15,Store North,Beauty,6,3713
+2026-01-14,15,Store South,Clothing,6,4647
+2026-01-14,15,Store South,Footwear,6,7805
+2026-01-14,15,Store South,Home,5,6169
+2026-01-14,15,Store South,Beauty,7,3686
+2026-01-14,15,Online,Clothing,7,5551
+2026-01-14,15,Online,Footwear,5,7569
+2026-01-14,15,Online,Home,8,8172
+2026-01-14,15,Online,Beauty,9,5484
+2026-01-14,16,Store North,Clothing,8,5800
+2026-01-14,16,Store North,Footwear,6,9365
+2026-01-14,16,Store North,Home,11,12265
+2026-01-14,16,Store North,Beauty,11,6763
+2026-01-14,16,Store South,Clothing,5,3775
+2026-01-14,16,Store South,Footwear,5,7838
+2026-01-14,16,Store South,Home,8,9752
+2026-01-14,16,Store South,Beauty,8,4383
+2026-01-14,16,Online,Clothing,6,4492
+2026-01-14,16,Online,Footwear,9,14052
+2026-01-14,16,Online,Home,7,7979
+2026-01-14,16,Online,Beauty,5,3387
+2026-01-14,17,Store North,Clothing,14,13600
+2026-01-14,17,Store North,Footwear,13,20283
+2026-01-14,17,Store North,Home,7,8246
+2026-01-14,17,Store North,Beauty,9,6098
+2026-01-14,17,Store South,Clothing,10,9428
+2026-01-14,17,Store South,Footwear,10,13021
+2026-01-14,17,Store South,Home,10,9707
+2026-01-14,17,Store South,Beauty,11,7310
+2026-01-14,17,Online,Clothing,7,6515
+2026-01-14,17,Online,Footwear,9,11864
+2026-01-14,17,Online,Home,11,11111
+2026-01-14,17,Online,Beauty,6,3269
+2026-01-14,18,Store North,Clothing,11,10372
+2026-01-14,18,Store North,Footwear,18,23530
+2026-01-14,18,Store North,Home,15,16003
+2026-01-14,18,Store North,Beauty,18,10917
+2026-01-14,18,Store South,Clothing,13,9775
+2026-01-14,18,Store South,Footwear,14,17710
+2026-01-14,18,Store South,Home,14,14316
+2026-01-14,18,Store South,Beauty,7,4118
+2026-01-14,18,Online,Clothing,12,9630
+2026-01-14,18,Online,Footwear,11,15453
+2026-01-14,18,Online,Home,10,11253
+2026-01-14,18,Online,Beauty,8,5101
+2026-01-14,19,Store North,Clothing,7,6710
+2026-01-14,19,Store North,Footwear,12,17906
+2026-01-14,19,Store North,Home,14,16188
+2026-01-14,19,Store North,Beauty,11,5749
+2026-01-14,19,Store South,Clothing,10,8067
+2026-01-14,19,Store South,Footwear,8,12369
+2026-01-14,19,Store South,Home,11,11375
+2026-01-14,19,Store South,Beauty,8,4668
+2026-01-14,19,Online,Clothing,12,9575
+2026-01-14,19,Online,Footwear,9,12299
+2026-01-14,19,Online,Home,18,20853
+2026-01-14,19,Online,Beauty,18,11174
+2026-01-14,20,Store North,Clothing,7,6036
+2026-01-14,20,Store North,Footwear,5,6553
+2026-01-14,20,Store North,Home,8,9011
+2026-01-14,20,Store North,Beauty,9,5343
+2026-01-14,20,Store South,Clothing,6,4662
+2026-01-14,20,Store South,Footwear,6,9411
+2026-01-14,20,Store South,Home,8,7928
+2026-01-14,20,Store South,Beauty,4,2411
+2026-01-14,20,Online,Clothing,17,13736
+2026-01-14,20,Online,Footwear,19,28604
+2026-01-14,20,Online,Home,17,17155
+2026-01-14,20,Online,Beauty,11,5658
+2026-01-14,21,Store North,Clothing,3,2531
+2026-01-14,21,Store North,Footwear,5,6103
+2026-01-14,21,Store North,Home,3,3428
+2026-01-14,21,Store North,Beauty,3,1906
+2026-01-14,21,Store South,Clothing,3,2354
+2026-01-14,21,Store South,Footwear,3,3577
+2026-01-14,21,Store South,Home,3,3567
+2026-01-14,21,Store South,Beauty,2,1173
+2026-01-14,21,Online,Clothing,10,9668
+2026-01-14,21,Online,Footwear,14,16955
+2026-01-14,21,Online,Home,11,13364
+2026-01-14,21,Online,Beauty,13,8505
+2026-01-14,22,Online,Clothing,11,9484
+2026-01-14,22,Online,Footwear,12,18028
+2026-01-14,22,Online,Home,9,9185
+2026-01-14,22,Online,Beauty,7,4373
+2026-01-14,23,Online,Clothing,6,4547
+2026-01-14,23,Online,Footwear,5,7407
+2026-01-14,23,Online,Home,7,6693
+2026-01-14,23,Online,Beauty,6,3646
+2026-01-15,0,Online,Clothing,3,2172
+2026-01-15,0,Online,Footwear,3,4519
+2026-01-15,0,Online,Home,4,4999
+2026-01-15,0,Online,Beauty,3,1934
+2026-01-15,1,Online,Clothing,2,1529
+2026-01-15,1,Online,Footwear,2,2487
+2026-01-15,1,Online,Home,2,1888
+2026-01-15,1,Online,Beauty,1,612
+2026-01-15,2,Online,Clothing,2,1638
+2026-01-15,2,Online,Footwear,2,3079
+2026-01-15,2,Online,Home,1,962
+2026-01-15,2,Online,Beauty,1,607
+2026-01-15,5,Online,Clothing,1,919
+2026-01-15,5,Online,Footwear,2,2884
+2026-01-15,5,Online,Home,1,1260
+2026-01-15,5,Online,Beauty,2,1145
+2026-01-15,6,Online,Clothing,4,3735
+2026-01-15,6,Online,Footwear,4,5492
+2026-01-15,6,Online,Home,4,5014
+2026-01-15,6,Online,Beauty,3,1966
+2026-01-15,7,Online,Clothing,6,4708
+2026-01-15,7,Online,Footwear,5,7232
+2026-01-15,7,Online,Home,4,3778
+2026-01-15,7,Online,Beauty,6,3256
+2026-01-15,8,Online,Clothing,4,3624
+2026-01-15,8,Online,Footwear,6,9051
+2026-01-15,8,Online,Home,8,9185
+2026-01-15,8,Online,Beauty,6,3916
+2026-01-15,9,Online,Clothing,10,8069
+2026-01-15,9,Online,Footwear,10,13038
+2026-01-15,9,Online,Home,7,6824
+2026-01-15,9,Online,Beauty,6,3189
+2026-01-15,10,Store North,Clothing,4,3667
+2026-01-15,10,Store North,Footwear,3,3843
+2026-01-15,10,Store North,Home,4,4696
+2026-01-15,10,Store North,Beauty,5,3022
+2026-01-15,10,Store South,Clothing,2,1496
+2026-01-15,10,Store South,Footwear,2,2571
+2026-01-15,10,Store South,Home,2,1879
+2026-01-15,10,Store South,Beauty,3,1678
+2026-01-15,10,Online,Clothing,11,9500
+2026-01-15,10,Online,Footwear,9,11187
+2026-01-15,10,Online,Home,11,12067
+2026-01-15,10,Online,Beauty,11,6747
+2026-01-15,11,Store North,Clothing,6,5009
+2026-01-15,11,Store North,Footwear,5,6058
+2026-01-15,11,Store North,Home,9,9834
+2026-01-15,11,Store North,Beauty,8,4657
+2026-01-15,11,Store South,Clothing,3,2649
+2026-01-15,11,Store South,Footwear,3,3758
+2026-01-15,11,Store South,Home,5,5176
+2026-01-15,11,Store South,Beauty,7,3719
+2026-01-15,11,Online,Clothing,12,10525
+2026-01-15,11,Online,Footwear,12,15417
+2026-01-15,11,Online,Home,10,10837
+2026-01-15,11,Online,Beauty,9,5983
+2026-01-15,12,Store North,Clothing,13,10405
+2026-01-15,12,Store North,Footwear,10,14460
+2026-01-15,12,Store North,Home,11,13725
+2026-01-15,12,Store North,Beauty,7,3836
+2026-01-15,12,Store South,Clothing,8,6100
+2026-01-15,12,Store South,Footwear,5,6108
+2026-01-15,12,Store South,Home,4,4335
+2026-01-15,12,Store South,Beauty,7,3937
+2026-01-15,12,Online,Clothing,8,7222
+2026-01-15,12,Online,Footwear,11,15188
+2026-01-15,12,Online,Home,11,13639
+2026-01-15,12,Online,Beauty,12,7470
+2026-01-15,13,Store North,Clothing,12,11527
+2026-01-15,13,Store North,Footwear,10,14187
+2026-01-15,13,Store North,Home,12,14817
+2026-01-15,13,Store North,Beauty,13,6797
+2026-01-15,13,Store South,Clothing,6,4806
+2026-01-15,13,Store South,Footwear,9,12862
+2026-01-15,13,Store South,Home,7,6832
+2026-01-15,13,Store South,Beauty,9,5724
+2026-01-15,13,Online,Clothing,13,11052
+2026-01-15,13,Online,Footwear,10,12238
+2026-01-15,13,Online,Home,6,6465
+2026-01-15,13,Online,Beauty,8,4441
+2026-01-15,14,Store North,Clothing,6,5807
+2026-01-15,14,Store North,Footwear,12,17179
+2026-01-15,14,Store North,Home,12,15178
+2026-01-15,14,Store North,Beauty,10,5585
+2026-01-15,14,Store South,Clothing,4,3661
+2026-01-15,14,Store South,Footwear,7,10245
+2026-01-15,14,Store South,Home,9,8954
+2026-01-15,14,Store South,Beauty,7,4370
+2026-01-15,14,Online,Clothing,8,5966
+2026-01-15,14,Online,Footwear,7,9310
+2026-01-15,14,Online,Home,9,10962
+2026-01-15,14,Online,Beauty,7,4444
+2026-01-15,15,Store North,Clothing,7,6745
+2026-01-15,15,Store North,Footwear,10,14210
+2026-01-15,15,Store North,Home,8,8310
+2026-01-15,15,Store North,Beauty,7,4792
+2026-01-15,15,Store South,Clothing,5,4269
+2026-01-15,15,Store South,Footwear,8,11730
+2026-01-15,15,Store South,Home,6,6428
+2026-01-15,15,Store South,Beauty,4,2300
+2026-01-15,15,Online,Clothing,10,8820
+2026-01-15,15,Online,Footwear,10,12755
+2026-01-15,15,Online,Home,8,9929
+2026-01-15,15,Online,Beauty,8,5085
+2026-01-15,16,Store North,Clothing,6,5824
+2026-01-15,16,Store North,Footwear,10,12905
+2026-01-15,16,Store North,Home,7,7817
+2026-01-15,16,Store North,Beauty,10,5268
+2026-01-15,16,Store South,Clothing,10,9553
+2026-01-15,16,Store South,Footwear,7,8675
+2026-01-15,16,Store South,Home,9,9895
+2026-01-15,16,Store South,Beauty,8,4813
+2026-01-15,16,Online,Clothing,7,6547
+2026-01-15,16,Online,Footwear,11,14216
+2026-01-15,16,Online,Home,9,9554
+2026-01-15,16,Online,Beauty,11,6616
+2026-01-15,17,Store North,Clothing,15,14142
+2026-01-15,17,Store North,Footwear,10,15218
+2026-01-15,17,Store North,Home,11,13676
+2026-01-15,17,Store North,Beauty,12,7892
+2026-01-15,17,Store South,Clothing,7,5590
+2026-01-15,17,Store South,Footwear,9,14486
+2026-01-15,17,Store South,Home,9,8856
+2026-01-15,17,Store South,Beauty,9,5149
+2026-01-15,17,Online,Clothing,10,8611
+2026-01-15,17,Online,Footwear,9,11926
+2026-01-15,17,Online,Home,7,8156
+2026-01-15,17,Online,Beauty,10,5520
+2026-01-15,18,Store North,Clothing,18,13205
+2026-01-15,18,Store North,Footwear,17,25265
+2026-01-15,18,Store North,Home,18,19123
+2026-01-15,18,Store North,Beauty,16,10524
+2026-01-15,18,Store South,Clothing,15,12732
+2026-01-15,18,Store South,Footwear,7,9807
+2026-01-15,18,Store South,Home,12,14664
+2026-01-15,18,Store South,Beauty,14,8250
+2026-01-15,18,Online,Clothing,12,10068
+2026-01-15,18,Online,Footwear,13,17708
+2026-01-15,18,Online,Home,13,12817
+2026-01-15,18,Online,Beauty,11,7529
+2026-01-15,19,Store North,Clothing,11,9891
+2026-01-15,19,Store North,Footwear,15,23216
+2026-01-15,19,Store North,Home,17,20716
+2026-01-15,19,Store North,Beauty,12,6804
+2026-01-15,19,Store South,Clothing,12,10994
+2026-01-15,19,Store South,Footwear,13,15666
+2026-01-15,19,Store South,Home,6,6860
+2026-01-15,19,Store South,Beauty,13,8964
+2026-01-15,19,Online,Clothing,18,14997
+2026-01-15,19,Online,Footwear,10,14562
+2026-01-15,19,Online,Home,19,20547
+2026-01-15,19,Online,Beauty,17,11434
+2026-01-15,20,Store North,Clothing,6,5553
+2026-01-15,20,Store North,Footwear,8,10779
+2026-01-15,20,Store North,Home,7,7772
+2026-01-15,20,Store North,Beauty,10,6527
+2026-01-15,20,Store South,Clothing,5,3713
+2026-01-15,20,Store South,Footwear,9,13053
+2026-01-15,20,Store South,Home,5,6181
+2026-01-15,20,Store South,Beauty,5,2965
+2026-01-15,20,Online,Clothing,13,10239
+2026-01-15,20,Online,Footwear,10,15279
+2026-01-15,20,Online,Home,22,25489
+2026-01-15,20,Online,Beauty,12,7074
+2026-01-15,21,Store North,Clothing,3,2617
+2026-01-15,21,Store North,Footwear,4,5473
+2026-01-15,21,Store North,Home,3,3642
+2026-01-15,21,Store North,Beauty,3,1738
+2026-01-15,21,Store South,Clothing,3,2349
+2026-01-15,21,Store South,Footwear,3,4294
+2026-01-15,21,Store South,Home,4,4130
+2026-01-15,21,Store South,Beauty,4,2514
+2026-01-15,21,Online,Clothing,12,10402
+2026-01-15,21,Online,Footwear,17,25547
+2026-01-15,21,Online,Home,9,10216
+2026-01-15,21,Online,Beauty,15,10091
+2026-01-15,22,Online,Clothing,11,10299
+2026-01-15,22,Online,Footwear,11,17264
+2026-01-15,22,Online,Home,11,11406
+2026-01-15,22,Online,Beauty,9,5529
+2026-01-15,23,Online,Clothing,7,6688
+2026-01-15,23,Online,Footwear,8,10383
+2026-01-15,23,Online,Home,8,8752
+2026-01-15,23,Online,Beauty,8,5155
