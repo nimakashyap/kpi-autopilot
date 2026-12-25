@@ -2,7 +2,7 @@
 
 Hourly KPI emails, built with Claude, MCP and Power Automate.
 
-![KPIs on Autopilot](docs/KPIs-on-Autopilot.png)
+![KPIs on Autopilot](KPIs-on-Autopilot.png)
 
 ## The idea
 
@@ -16,16 +16,16 @@ This repository is a small proof of concept of that approach. **All data here is
 
 | Step | In the real solution | In this demo |
 | --- | --- | --- |
-| Data | Power BI report | `data/sample_sales.csv` |
+| Data | Power BI report | `sample_sales.csv` |
 | Connection | Local MCP server for Power BI | `mcp_server.py` |
 | HTML email | Generated with Claude | `kpi_report.py` |
-| Delivery | Power Automate, every hour | Steps in [docs/power-automate-flow.md](docs/power-automate-flow.md) |
+| Delivery | Power Automate, every hour | Steps in [power-automate-flow.md](power-automate-flow.md) |
 
 ## What the email looks like
 
-![Email preview](docs/email-preview.png)
+![Email preview](email-preview.png)
 
-It shows sales, orders, average order value and progress against the daily target. It also has the hourly trend, a comparison with yesterday and a split by store. The full HTML is in [docs/sample_email.html](docs/sample_email.html).
+It shows sales, orders, average order value and progress against the daily target. It also has the hourly trend, a comparison with yesterday and a split by store. The full HTML is in [sample_email.html](sample_email.html).
 
 ## Run it
 
@@ -35,7 +35,7 @@ You need Python 3.10 or newer. The report itself needs no extra packages:
 python kpi_report.py --hour 15
 ```
 
-This writes the email to `docs/sample_email.html`. Open it in a browser. Try another hour from 1 to 24 to see the numbers change.
+This writes the email to `sample_email.html`. Open it in a browser. Try another hour from 1 to 24 to see the numbers change.
 
 ## Connect it to Claude Desktop
 
@@ -67,7 +67,7 @@ Replace the demo server with an MCP server that can query a Power BI model, such
 | `kpi_report.py` | Calculates the KPIs and builds the HTML email |
 | `mcp_server.py` | Gives Claude two tools: read the KPIs, create the email |
 | `make_sample_data.py` | Creates the made-up sales data |
-| `docs/power-automate-flow.md` | Steps to send the email every hour |
+| `power-automate-flow.md` | Steps to send the email every hour |
 
 ## Author
 

@@ -12,8 +12,8 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).parent
-DATA = HERE / "data" / "sample_sales.csv"
-OUTPUT = HERE / "docs" / "sample_email.html"
+DATA = HERE / "sample_sales.csv"
+OUTPUT = HERE / "sample_email.html"
 DAILY_TARGET = 1_000_000  # made-up target for the sample data
 
 DARK, CREAM, GREEN, ORANGE, MUTED = "#3e2316", "#f6ede5", "#b7c99b", "#d9975c", "#6b4a38"
