@@ -2,7 +2,7 @@
 
 <img src="KPIs-on-Autopilot.png" alt="KPIs on Autopilot" width="380">
 
-![KPIs on Autopilot](KPIs-on-Autopilot.png)
+
 
 ## The idea
 
