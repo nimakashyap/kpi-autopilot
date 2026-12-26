@@ -1,5 +1,7 @@
 # KPI Autopilot
 
+Hourly KPI emails, built with Claude, MCP and Power Automate.
+
 <img src="KPIs-on-Autopilot.png" alt="KPIs on Autopilot" width="380">
 
 
